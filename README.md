@@ -1,9 +1,6 @@
-<p align="center">
-  ![lalitjakhar github io_image-carousel_](https://github.com/user-attachments/assets/02e2fb80-99eb-4841-b289-51bdc8be9c13)
-</p>
+![Image carousel preview](https://github.com/user-attachments/assets/02e2fb80-99eb-4841-b289-51bdc8be9c13)
 
 # Image Carousel
-
 A responsive image slider with previous / next controls, built with plain HTML, CSS and JavaScript.
 
 **Live demo:** https://lalitjakhar.github.io/image-carousel/
